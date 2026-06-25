@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmácia ViverBem - Tabelas</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Requisito VI: Estilização interna específica para a tabela -->
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th {
+            background-color: #0288d1;
+            color: #ffffff;
+            padding: 12px;
+        }
+        td {
+            border: 1px solid #dddddd;
+            padding: 10px;
+            text-align: left;
+        }
+        tr:nth-child(even) {
+            background-color: #f1f8e9;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Farmácia ViverBem</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="conteudo.html">Informação</a> | 
+            <a href="dados.html">Tabelas</a> | 
+            <a href="cadastro.html">Cadastro</a>
+        </nav>
+
+<img src="logo_farmacia.jpg" alt="Logotipo da Farmácia" style="width:100px; height:100px; display: block; margin-right: auto;">
+
+    </header>
+
+    <main>
+        <section>
+            <h2>Tabela de Medicamentos</h2>
+            <p>Consulte abaixo as especificações de categorias e a escala de profissionais responsáveis:</p>
+            
+            <table>
+                <tr>
+                    <th>Categoria</th>
+                    <th>Uso Específico</th>
+                    <th>Receita</th>
+                    <th>Farmacêutico Responsável</th>
+                </tr>
+                <tr>
+                    <td>Analgésicos</td>
+                    <td>Alívio de dores gerais</td>
+                    <td>Não</td>
+                    <td>Dr. Tiago Mota</td>
+                </tr>
+                <tr>
+                    <td>Antibióticos</td>
+                    <td>Combate a infecções bacterianas</td>
+                    <td>Sim</td>
+                    <td>Dra. Lucia Reis</td>
+                </tr>
+                <tr>
+                    <td>Antitérmicos</td>
+                    <td>Controle da febre</td>
+                    <td>Não</td>
+                    <td>Dr. Alberto Júnior</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Farmácia ViverBem. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
